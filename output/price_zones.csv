@@ -1,0 +1,103 @@
+grouping,zone,country
+main,Austria + Czechia,Austria
+main,Austria + Czechia,Czechia
+main,Belgium + Netherlands,Belgium
+main,Belgium + Netherlands,Netherlands
+main,Denmark + Germany + Luxembourg,Denmark
+main,Denmark + Germany + Luxembourg,Germany
+main,Denmark + Germany + Luxembourg,Luxembourg
+main,Estonia + Latvia + Lithuania,Estonia
+main,Estonia + Latvia + Lithuania,Latvia
+main,Estonia + Latvia + Lithuania,Lithuania
+main,Finland,Finland
+main,France,France
+main,Greece,Greece
+main,Croatia + Hungary + Slovakia + Slovenia,Hungary
+main,Croatia + Hungary + Slovakia + Slovenia,Slovakia
+main,Croatia + Hungary + Slovakia + Slovenia,Slovenia
+main,Croatia + Hungary + Slovakia + Slovenia,Croatia
+main,Italy,Italy
+main,Norway,Norway
+main,Poland,Poland
+main,Portugal + Spain,Portugal
+main,Portugal + Spain,Spain
+main,Bulgaria + Romania,Romania
+main,Bulgaria + Romania,Bulgaria
+main,Sweden,Sweden
+main,Switzerland,Switzerland
+main,United Kingdom,United Kingdom
+main,Serbia,Serbia
+main,Ireland,Ireland
+main,Montenegro,Montenegro
+main,North Macedonia,North Macedonia
+main,Albania + Kosovo,Albania
+main,Albania + Kosovo,Kosovo
+main,Moldova,Moldova
+broad,Austria + Croatia + Czechia + Hungary + Slovakia + Slovenia,Austria
+broad,Austria + Croatia + Czechia + Hungary + Slovakia + Slovenia,Czechia
+broad,Austria + Croatia + Czechia + Hungary + Slovakia + Slovenia,Hungary
+broad,Austria + Croatia + Czechia + Hungary + Slovakia + Slovenia,Slovakia
+broad,Austria + Croatia + Czechia + Hungary + Slovakia + Slovenia,Slovenia
+broad,Austria + Croatia + Czechia + Hungary + Slovakia + Slovenia,Croatia
+broad,Belgium + Denmark + Germany + Luxembourg + Netherlands,Belgium
+broad,Belgium + Denmark + Germany + Luxembourg + Netherlands,Denmark
+broad,Belgium + Denmark + Germany + Luxembourg + Netherlands,Germany
+broad,Belgium + Denmark + Germany + Luxembourg + Netherlands,Luxembourg
+broad,Belgium + Denmark + Germany + Luxembourg + Netherlands,Netherlands
+broad,Estonia + Latvia + Lithuania,Estonia
+broad,Estonia + Latvia + Lithuania,Latvia
+broad,Estonia + Latvia + Lithuania,Lithuania
+broad,Finland,Finland
+broad,France,France
+broad,Greece,Greece
+broad,Italy,Italy
+broad,Norway + Sweden,Norway
+broad,Norway + Sweden,Sweden
+broad,Poland,Poland
+broad,Portugal + Spain,Portugal
+broad,Portugal + Spain,Spain
+broad,Bulgaria + Romania,Romania
+broad,Bulgaria + Romania,Bulgaria
+broad,Switzerland,Switzerland
+broad,United Kingdom,United Kingdom
+broad,Serbia,Serbia
+broad,Ireland,Ireland
+broad,Montenegro,Montenegro
+broad,North Macedonia,North Macedonia
+broad,Albania + Kosovo,Albania
+broad,Albania + Kosovo,Kosovo
+broad,Moldova,Moldova
+full_period,Austria + Czechia,Austria
+full_period,Austria + Czechia,Czechia
+full_period,Belgium + Netherlands,Belgium
+full_period,Belgium + Netherlands,Netherlands
+full_period,Denmark,Denmark
+full_period,Estonia,Estonia
+full_period,Finland,Finland
+full_period,France,France
+full_period,Germany + Luxembourg,Germany
+full_period,Germany + Luxembourg,Luxembourg
+full_period,Greece,Greece
+full_period,Hungary + Slovakia,Hungary
+full_period,Hungary + Slovakia,Slovakia
+full_period,Italy,Italy
+full_period,Latvia + Lithuania,Latvia
+full_period,Latvia + Lithuania,Lithuania
+full_period,Norway,Norway
+full_period,Poland,Poland
+full_period,Portugal + Spain,Portugal
+full_period,Portugal + Spain,Spain
+full_period,Romania,Romania
+full_period,Croatia + Slovenia,Slovenia
+full_period,Croatia + Slovenia,Croatia
+full_period,Sweden,Sweden
+full_period,Switzerland,Switzerland
+full_period,United Kingdom,United Kingdom
+full_period,Bulgaria,Bulgaria
+full_period,Serbia,Serbia
+full_period,Ireland,Ireland
+full_period,Montenegro,Montenegro
+full_period,North Macedonia,North Macedonia
+full_period,Albania + Kosovo,Albania
+full_period,Albania + Kosovo,Kosovo
+full_period,Moldova,Moldova
