@@ -30,11 +30,11 @@ Needs R with `tidyverse`, `jsonlite`, `sysfonts` and CREA's `rcrea` plotting pac
 | `09_linkage`, `10_zones`, `11_chart_linkage` | Price linkage between countries and the zone models |
 | `12_chart_relationships`, `13_dummy_test` | Price against the mix; test of the zone dummies |
 | `15_retail_download`, `16_retail_models` | Eurostat household and industry prices (half-yearly, to 2026 H1) matched to the zone mix; shared setup for the scripts below |
-| `21_change_2019`, `22_change_2019_sources`, `23_change_charts` | Did price changes since 2019 depend on the starting clean share? Cross-country regressions, by source, and charts |
+| `27_end_share_charts` | Price changes 2019 to 2025 against the clean share in 2025, controlling for the starting price; scatter and group price-path charts |
 
-## Retail prices and the 2019 starting share
+## Retail prices and the clean share in 2025
 
-Price rises from 2019 to 2025 were smaller where the clean share of generation was higher in 2019: about 5% smaller for household prices excluding tax (7% for wholesale, 6% for industry) per 10 points, and the result holds when controlling for the 2019 gas share. The change in clean share since 2019 shows no clear link to household prices. By source, the 2019 hydro and nuclear shares carry the effect; wind and solar do not. About 27 countries, so correlations rather than causal effects.
+Countries with more clean power in 2025 saw smaller electricity price rises from 2019 to 2025, after controlling for the starting price and the change in demand: per 10 points of clean share, wholesale prices rose about 9% less, household prices excluding tax about 6% less and industry prices about 6% less (about 27 countries; all significant at the 5% level). Correlations rather than causal effects. A test with 2015 as the start year gave weaker and less consistent results, and splitting the effect by technology was mostly not significant, so neither is included.
 
 ## Data sources
 
