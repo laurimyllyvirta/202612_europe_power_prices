@@ -7,7 +7,7 @@ Monthly regressions of wholesale power prices on the generation mix, fuel and ca
 ## Findings
 
 - Countries with tightly linked prices are merged into price zones (every pair has at least a 0.90 correlation in day-to-day price changes since 2023), giving 22 zones from 33 countries.
-- At 2026 gas and carbon prices, 10 percentage points more clean power goes with prices about 11 EUR/MWh lower.
+- At 2026 gas and carbon prices, 10 percentage points more clean power goes with prices about 11 EUR/MWh lower, or 9% of the 2026 average price (12% in a log-price version of the model).
 - Wind and the total clean share are significant with either fuel prices or month effects as controls (clean only borderline with month effects at zone level). Solar and hydro are significant only in the model with fuel price interactions.
 - A higher clean share goes with much lower pass-through of carbon prices into power prices, but no clear difference for gas prices.
 - Country (zone) dummies are needed.
