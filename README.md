@@ -31,15 +31,27 @@ Needs R with `tidyverse`, `jsonlite`, `sysfonts` and CREA's `rcrea` plotting pac
 | `12_chart_relationships`, `13_dummy_test` | Price against the mix; test of the zone dummies |
 | `15_retail_download`, `16_retail_models` | Eurostat household and industry prices (half-yearly, to 2026 H1) matched to the zone mix; shared setup for the scripts below |
 | `27_end_share_charts` | Price changes 2019 to 2025 against the clean share in 2025, controlling for the starting price; scatter and group price-path charts |
+| `29_tariff_download` | Eurostat price components and solar capacity by plant size; Ember annual generation |
+| `32_component_data`, `33_component_regressions_sources`, `37_solar_by_size` | Household and industry price components against the source of power, with solar also split by plant size |
 
 ## Retail prices and the clean share in 2025
 
-Countries with more clean power in 2025 saw smaller electricity price rises from 2019 to 2025, after controlling for the starting price and the change in demand: per 10 points of clean share, wholesale prices rose about 9% less, household prices excluding tax about 6% less and industry prices about 6% less (about 27 countries; all significant at the 5% level). Correlations rather than causal effects. A test with 2015 as the start year gave weaker and less consistent results, and splitting the effect by technology was mostly not significant, so neither is included.
+Countries with more clean power in 2025 saw smaller electricity price rises from 2019 to 2025, after controlling for the starting price and the change in demand: per 10 points of clean share, wholesale prices rose about 9% less, household prices excluding tax about 6% less and industry prices about 6% less (about 27 countries; all significant at the 5% level). Correlations rather than causal effects. A test with 2015 as the start year gave weaker and less consistent results, so it is not included. Splitting the effect on total prices by technology was mostly not significant; the split by price component is below.
+
+## Price components and the source of power
+
+The change in each component of household and industry electricity prices from 2019 to 2025 is regressed on the 2025 share of each source in the country's price zone, the starting total price and the change in demand (27 countries). Only results with p<0.1 are shown, not adjusted for the number of tests. Correlations rather than causal effects.
+
+![Price components and the source of power](output/component_regressions_sources.png)
+
+The second version splits solar into plants under 1 MW and of 1 MW and over, using 2024 capacity shares; Romania's size data look wrong and are replaced by the average of the other countries. The solar estimates are unstable and depend on a few countries.
+
+![Price components with solar split by plant size](output/solarsize_change.png)
 
 ## Data sources
 
-- [Eurostat](https://ec.europa.eu/eurostat): household and industry electricity prices (`nrg_pc_204`, `nrg_pc_205`)
-- [Ember](https://ember-energy.org): wholesale electricity prices (daily, monthly) and monthly generation
+- [Eurostat](https://ec.europa.eu/eurostat): household and industry electricity prices (`nrg_pc_204`, `nrg_pc_205`), price components (`nrg_pc_204_c`, `nrg_pc_205_c`) and solar capacity by plant size (`nrg_inf_epcrw`)
+- [Ember](https://ember-energy.org): wholesale electricity prices (daily, monthly), monthly and annual generation
 - [FRED](https://fred.stlouisfed.org/series/PNGASEUUSDM) (IMF): European gas price; November 2026 from Yahoo Finance
 - [Instrat](https://energy-api.instrat.pl): EU ETS carbon price
 - European Central Bank: EUR/USD exchange rate
