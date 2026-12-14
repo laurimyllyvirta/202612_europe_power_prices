@@ -33,6 +33,7 @@ Needs R with `tidyverse`, `jsonlite`, `sysfonts` and CREA's `rcrea` plotting pac
 | `27_end_share_charts` | Price changes 2019 to 2025 against the clean share in 2025, controlling for the starting price; scatter and group price-path charts |
 | `29_tariff_download` | Eurostat price components and solar capacity by plant size; Ember annual generation |
 | `32_component_data`, `33_component_regressions_sources`, `37_solar_by_size` | Household and industry price components against the source of power, with solar also split by plant size |
+| `40_windsolar_confounders` | Household, industry and average retail prices against the wind and solar share, adding confounders one at a time |
 
 ## Retail prices and the clean share in 2025
 
@@ -48,9 +49,23 @@ The second version splits solar into plants under 1 MW and of 1 MW and over, usi
 
 ![Price components with solar split by plant size](output/solarsize_change.png)
 
+## Wind and solar share and retail prices: the role of confounders
+
+The 2025 retail price is regressed on the wind and solar share of the country's price zone, adding GDP per capita, then the 2015 price multiplied by the zone's 2015 wind and solar share, then the 2015 price (27 countries). The average price weights household and industry prices by electricity consumption.
+
+Without controls, countries with more wind and solar had higher household and average prices in 2025; industry prices show no link. With all controls, or with GDP alone once Norway is left out, none of the three has a significant link. The 2015 price may itself include early support costs, so controlling for it can remove part of an effect. Correlations rather than causal effects.
+
+![Estimates as controls are added](output/windsolar_confounders.png)
+
+![Scatter plots for each model](output/windsolar_confounders_scatter.png)
+
+As a warning against reading correlations as causes: wind and solar share also goes with higher income.
+
+![Wind and solar share and GDP per capita](output/windsolar_gdp.png)
+
 ## Data sources
 
-- [Eurostat](https://ec.europa.eu/eurostat): household and industry electricity prices (`nrg_pc_204`, `nrg_pc_205`), price components (`nrg_pc_204_c`, `nrg_pc_205_c`) and solar capacity by plant size (`nrg_inf_epcrw`)
+- [Eurostat](https://ec.europa.eu/eurostat): household and industry electricity prices (`nrg_pc_204`, `nrg_pc_205`), price components (`nrg_pc_204_c`, `nrg_pc_205_c`), solar capacity by plant size (`nrg_inf_epcrw`), electricity consumption (`nrg_bal_c`) and GDP per capita (`nama_10_pc`)
 - [Ember](https://ember-energy.org): wholesale electricity prices (daily, monthly), monthly and annual generation
 - [FRED](https://fred.stlouisfed.org/series/PNGASEUUSDM) (IMF): European gas price; November 2026 from Yahoo Finance
 - [Instrat](https://energy-api.instrat.pl): EU ETS carbon price
